@@ -4,7 +4,7 @@ torchvision
 opencv-python-headless==4.11.0.86
 numpy
 pandas
-scikit-learn
+scikit-learn==1.9.1
 matplotlib
 plotly
 Pillow
