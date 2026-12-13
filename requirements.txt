@@ -1,0 +1,15 @@
+streamlit
+torch
+torchvision
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+matplotlib
+plotly
+Pillow
+scipy
+tqdm
+joblib
+soundfile
+reportlab
